@@ -1,6 +1,6 @@
 # Prompt segment toggles.
 show_git = true
 show_exit = true
-show_ssh = true
+show_ssh = false
 color = "auto"
 separator = " "
